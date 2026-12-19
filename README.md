@@ -641,7 +641,7 @@ Do you have any suggestions on how we could improve this project overall? Let us
 
 <br>
 
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
+### <p align="center"> <img width="480" height="216" alt="eyes_fabiway_blue_glitter (1)" src="https://github.com/user-attachments/assets/6d80ad2f-0671-4179-99c2-7e26a77af28e" />
 
 
 <br><br>
